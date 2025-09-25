@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evolução da Química Capilar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header centralizado -->
+  <header>
+    <h1 class="site-title">Evolução da Química Capilar</h1>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#essencia">Nossa Essência</a></li>
+        <li><a href="#periodos">Períodos</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="hero">
+    <div class="hero-content">
+      <h2>Evolução da Química Capilar</h2>
+      <p>Da alquimia antiga às tecnologias sustentáveis que moldam o futuro dos cabelos</p>
+      <a href="#essencia" class="btn">Descubra Mais</a>
+    </div>
+  </section>
+
+  <!-- Nossa Essência -->
+  <section id="essencia" class="about">
+    <h2>Nossa Essência</h2>
+    <p>A história da química capilar é também a história da identidade e da transformação. Dos rituais da Antiguidade às inovações verdes, cada etapa reflete a busca pela beleza, bem-estar e expressão pessoal.</p>
+  </section>
+
+  <!-- Períodos em Cards -->
+  <section id="periodos" class="cards">
+    <h2>Principais Períodos</h2>
+    <div class="card-container">
+      <div class="card" data-desc="Primeiros usos de plantas, óleos e minerais na coloração e cuidado dos cabelos.">
+        <h3>Origens e Primeiras Técnicas</h3>
+        <p>No Egito, Grécia e Roma antigas, o cabelo já era símbolo de beleza e status. Usavam pigmentos naturais como henna, óleos aromáticos e máscaras de plantas para proteger e embelezar os fios.</p>
+      </div>
+      <div class="card" data-desc="Surgimento de fórmulas industrializadas e a popularização dos cosméticos para o público em massa.">
+        <h3>Avanços da Indústria Cosmética</h3>
+        <p>om o avanço industrial no século XIX e XX, surgiram os primeiros produtos cosméticos em larga escala. Shampoo líquido, tinturas prontas e cremes modeladores passaram a democratizar o cuidado capilar.</p>
+      </div>
+      <div class="card" data-desc="Difusão de técnicas químicas de transformação capilar como permanentes, alisamentos e progressivas.">
+        <h3>Era dos Alisamentos e Progressivas</h3>
+        <p>A partir da segunda metade do século XX, técnicas químicas avançadas possibilitaram alisamentos permanentes, progressivas e tratamentos de reconstrução, criando novas possibilidades estéticas e técnicas para hairstylists.</p>
+      </div>
+      <div class="card" data-desc="Novos compostos, biotecnologia e preocupação com o impacto ambiental da indústria capilar.">
+        <h3>Novas Tendências e Tecnologias Sustentáveis</h3>
+        <p>Hoje, a química capilar caminha para fórmulas biodegradáveis, ingredientes orgânicos e biotecnológicos. O foco é unir performance, saúde dos fios e responsabilidade ambiental</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria -->
+  <section id="galeria" class="gallery">
+    <h2>Galeria Histórica</h2>
+    <div class="gallery-container">
+      <div class="gallery-item">
+        <img src="imagens/tecnicaantiga.png" alt="Técnicas da antiguidade">
+        <p>Rituais antigos</p>
+      </div>
+      <div class="gallery-item">
+        <img src="imagens/primeira industria cosmetica.png" alt="Indústria cosmética">
+        <p>Shiseido Company, empresa de cosméticos mais antiga do mundo</p>
+      </div>
+      <div class="gallery-item">
+        <img src="imagens/cabelo.png" alt="Alisamentos químicos">
+        <p>Transformações químicas</p>
+      </div>
+      <div class="gallery-item">
+        <img src="imagens/sustentavel.png" alt="Produtos sustentáveis">
+        <p>Produtos Sustentáveis</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contact">
+    <h2>Entre em Contato</h2>
+    <form id="contact-form">
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" name="nome" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="mensagem">Mensagem:</label>
+      <textarea id="mensagem" name="mensagem" required></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="form-feedback"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Siga-nos nas redes sociais: 
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">LinkedIn</a>
+    </p>
+    <p>© 2025 Evolução da Química Capilar.</p>
+  </footer>
+
+  <!-- Modal Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
